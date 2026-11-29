@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 const BENEFITS = [
   { icon: TrendingUp, title: 'Up to 130% contracts', desc: 'Start at 75% and grow — your ceiling is 160% total field compensation.' },
   { icon: Users, title: '70+ carrier appointments', desc: 'Annuities, life, Medicare, disability income from top-rated carriers nationwide.' },
-  { icon: BookOpen, title: 'Training & mentorship', desc: 'NXT Academy, licensing support, product training, and a dedicated upline.' },
+  { icon: BookOpen, title: 'Training & mentorship', desc: 'NXT University, licensing support, product training, and a dedicated upline.' },
   { icon: Shield, title: 'You own your book', desc: 'Your clients, your relationships. Immediate release — no lock-in, no non-competes.' },
 ]
 
@@ -93,10 +93,10 @@ export default function GetStartedPage() {
               Create your account in under two minutes and get started today.
             </p>
             <div className="mt-9 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-              <a href={CRM_JOIN_URL} className="btn btn-primary inline-flex">
+              <a href={CRM_JOIN_URL} className="btn btn-primary btn-lg inline-flex">
                 Create account <ArrowRight size={16} />
               </a>
-              <Link href="/careers" className="btn btn-ghost inline-flex">
+              <Link href="/careers" className="btn btn-outline btn-lg inline-flex">
                 Learn more about careers
               </Link>
             </div>

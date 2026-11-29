@@ -53,7 +53,7 @@ const TOP_REASONS = [
   },
   {
     icon: GraduationCap,
-    title: 'NXT Academy — 24/7 on-demand training',
+    title: 'NXT University — 24/7 on-demand training',
     desc: 'Licensing prep, product training, sales skills, leadership development. Everything you need, whenever you need it.',
   },
   {

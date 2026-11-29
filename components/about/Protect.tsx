@@ -58,7 +58,7 @@ export default function Protect({ values }: { values: ProtectValue[] }) {
         <span className="pt-flash" aria-hidden="true" key={`f${at}`} />
         <p className="pt-num" aria-hidden="true" key={`n${at}`}><b>{two(Math.min(at + 1, n))}</b><span>/ {two(n)}</span></p>
         <div className="pt-head">
-          <p className="chip">Our values</p>
+          <p className="chip chip-lg">Our Values</p>
           <p className="pt-lead">Seven principles that guide every decision we make — for our advisors and for the families we serve.</p>
         </div>
 
@@ -89,7 +89,7 @@ export default function Protect({ values }: { values: ProtectValue[] }) {
       </div>
 
       <div className="pt-plain container">
-        <p className="chip">Our values</p>
+        <p className="chip chip-lg">Our Values</p>
         <p className="pt-word" aria-hidden="true">P.R.O.T.E.C.T</p>
         <p className="pt-lead">Seven principles that guide every decision we make — for our advisors and for the families we serve.</p>
         <ol>

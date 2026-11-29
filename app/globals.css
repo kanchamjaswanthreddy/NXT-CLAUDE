@@ -770,3 +770,26 @@ html.lenis.lenis-stopped { overflow: hidden; }
   .pt[data-live] .pt-letters [data-state="on"] span, .pt[data-live] .pt-letters [data-state="all"] span { filter: none; animation: none; }
 }
 @layer components { .pt[data-done] .pt-head .pt-lead { opacity: 0; } .pt-head .pt-lead { transition: opacity .5s ease; } .pt[data-done] .pt-panel > p { font-size: clamp(1.4rem, 2.4vw, 2.2rem); color: #fff; } }
+
+
+/* ---------- 29 Nov edits ---------- */
+@layer components {
+  /* Larger section labels: Our Vision, Our Mission, Our Values */
+  .chip.chip-lg { gap: 12px; padding: 11px 24px 11px 18px; font-size: clamp(1.375rem, 2vw, 1.875rem); font-weight: 600; }
+  .chip.chip-lg::before { width: 10px; height: 10px; }
+
+  /* Header: the left links match the "Agent login" button on the right */
+  .nav .nav-wide, .nav[data-tone="dark"] .nav-wide { height: 44px; padding: 0 18px; border: 1.5px solid var(--color-sunrise); background: var(--color-midnight); color: #fff; font-weight: 600; box-shadow: 0 10px 26px -10px rgba(12, 16, 34, .6); }
+  .nav .nav-wide:hover, .nav[data-tone="dark"] .nav-wide:hover, .nav .nav-wide[aria-current="page"], .nav[data-tone="dark"] .nav-wide[aria-current="page"] { background: var(--color-navy); color: #fff; }
+
+  /* Menu: everything in bold */
+  .menu-head, .menu-group > p, .menu-links a, .menu-tel, .menu-foot .btn { font-weight: 700; }
+
+  /* A larger button for the main action on a page */
+  .btn.btn-lg { min-height: 64px; padding-inline: 34px; font-size: 1.3125rem; font-weight: 600; }
+  .btn-primary.btn-lg, .btn-cta.btn-lg, .btn-light.btn-lg { gap: 18px; padding: 0 9px 0 30px; }
+  .btn-primary.btn-lg::after, .btn-cta.btn-lg::after, .btn-light.btn-lg::after { width: 46px; height: 46px; background-size: 19px; }
+
+  /* Footer column headings */
+  .footer .footer-h { font-size: 1.375rem; font-weight: 700; letter-spacing: -.02em; color: #fff; }
+}

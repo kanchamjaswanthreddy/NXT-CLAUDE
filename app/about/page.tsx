@@ -151,7 +151,7 @@ export default function AboutPage() {
       <section className="section on-dark bg-midnight text-center">
         <div className="container">
           <Reveal>
-            <p className="chip mb-8">Our Vision</p>
+            <p className="chip chip-lg mb-8">Our Vision</p>
             <blockquote className="mx-auto max-w-[22em] text-[clamp(1.75rem,4.2vw,3.5rem)] font-semibold leading-[1.1] tracking-[-.04em] text-white">
               To be a financial services company built on integrity and purpose — where advisors own their future and every family is protected.
             </blockquote>
@@ -163,7 +163,7 @@ export default function AboutPage() {
       <section className="section bg-white text-center">
         <div className="container">
           <Reveal>
-            <p className="chip mb-8">Our Mission</p>
+            <p className="chip chip-lg mb-8">Our Mission</p>
             <blockquote className="mx-auto max-w-[22em] text-[clamp(1.75rem,4.2vw,3.5rem)] font-semibold leading-[1.1] tracking-[-.04em] text-midnight">
               To build careers worth having, agencies worth owning, and legacies worth leaving — while giving every family access to financial protection they can trust.
             </blockquote>
