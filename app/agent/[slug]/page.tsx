@@ -15,7 +15,7 @@ import { getAgentPage } from '@/lib/agent-page'
 // One page per advisor: nxtfinancialgroup.com/agent/<name>. The layout and words are the same for
 // everyone; only the name, photo, bio and contact details change, and those come approved from the back office.
 
-export const revalidate = 60
+export const dynamic = 'force-dynamic'
 type Props = { params: Promise<{ slug: string }> }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

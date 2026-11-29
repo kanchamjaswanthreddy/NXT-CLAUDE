@@ -21,7 +21,8 @@ export interface AgentPage {
 export async function getAgentPage(slug: string): Promise<AgentPage | null> {
   if (!/^[a-z0-9-]{2,60}$/.test(slug)) return null
   try {
-    const res = await fetch(`${CRM}/api/public/agent-page/${slug}`, { next: { revalidate: 60 } })
+    // Always asked fresh, never kept: when an admin switches a page off it must disappear at once.
+    const res = await fetch(`${CRM}/api/public/agent-page/${slug}`, { cache: 'no-store' })
     if (!res.ok) return null
     const d = await res.json()
     if (!d?.name || !d?.bio) return null
