@@ -35,7 +35,7 @@ const PROTECT_VALUES = [
 ]
 
 const ADVISOR_BENEFITS = [
-  'Competitive commission contracts from 75% to 130%',
+  'Competitive commission contracts from 75% to 120%, with bonus up to 130%',
   'Generational override structure (up to 30% total)',
   'True book of business ownership',
   'Legacy and right-to-transfer program',
