@@ -878,8 +878,8 @@ html.lenis.lenis-stopped { overflow: hidden; }
 .ag-stream-row[data-back] { animation-direction: reverse; animation-duration: 84s; }
 .ag-stream:hover .ag-stream-row { animation-play-state: paused; }
 .ag-stream ul { display: flex; align-items: center; gap: clamp(2.4rem, 5vw, 4.2rem); padding-right: clamp(2.4rem, 5vw, 4.2rem); }
-.ag-stream li { flex: none; display: grid; place-items: center; height: 64px; filter: grayscale(1); opacity: .62; transition: filter .3s, opacity .3s, scale .4s var(--ease-out-expo); }
-.ag-stream li:hover { filter: none; opacity: 1; scale: 1.08; }
+.ag-stream li { flex: none; display: grid; place-items: center; height: 64px; transition: scale .4s var(--ease-out-expo); }
+.ag-stream li:hover { scale: 1.1; }
 
 /* steps */
 .ag-steps { position: relative; margin-top: 3rem; display: grid; gap: 1.3rem; }
