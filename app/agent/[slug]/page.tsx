@@ -3,9 +3,14 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowRight, Mail, Phone, MapPin } from 'lucide-react'
 import { Reveal, Stagger, Item } from '@/components/motion'
+import ScrollWords from '@/components/ScrollWords'
 import AgentContactForm from '@/components/AgentContactForm'
+import AgentHero from '@/components/agent/AgentHero'
+import AgentExplorer from '@/components/agent/AgentExplorer'
+import AgentSteps from '@/components/agent/AgentSteps'
+import AgentDock from '@/components/agent/AgentDock'
+import CarrierStream from '@/components/agent/CarrierStream'
 import { getAgentPage } from '@/lib/agent-page'
-import { solutions } from '@/lib/solutions'
 
 // One page per advisor: nxtfinancialgroup.com/agent/<name>. The layout and words are the same for
 // everyone; only the name, photo, bio and contact details change, and those come approved from the back office.
@@ -43,67 +48,35 @@ export default async function AgentPublicPage({ params }: Props) {
   const a = await getAgentPage(slug)
   if (!a) notFound()
   const first = a.firstName
-  const bio = a.bio.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)
 
   return (
     <>
-      {/* Who this is */}
-      <section className="ag-hero on-dark" data-tone="dark">
-        <div className="container ag-hero-in">
-          <div className="ag-hero-text">
-            <p className="chip">NXT Financial Group advisor</p>
-            <h1 className="ag-name">{a.name}</h1>
-            <p className="ag-role">{a.title}{a.city && <><span aria-hidden="true"> · </span><MapPin size={17} aria-hidden="true" className="inline -translate-y-px" /> {a.city}</>}</p>
-            <div className="ag-bio">{bio.map((p, i) => <p key={i}>{p}</p>)}</div>
-            <div className="ag-cta">
-              <a href="#consult" className="btn btn-cta">Ask for a consultation <ArrowRight size={16} /></a>
-              <a href="#join" className="btn btn-outline">Join {first}&rsquo;s team</a>
-            </div>
-            <ul className="ag-contact">
-              {a.email && <li><a href={`mailto:${a.email}`}><Mail size={18} aria-hidden="true" />{a.email}</a></li>}
-              {a.phone && <li><a href={`tel:${a.phone.replace(/[^\d+]/g, '')}`}><Phone size={18} aria-hidden="true" />{a.phone}</a></li>}
-            </ul>
-          </div>
-          {a.photoUrl && (
-            <div className="ag-photo">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={a.photoUrl} alt={`${a.name}, ${a.title || 'advisor'} at NXT Financial Group`} width={720} height={720} fetchPriority="high" />
-            </div>
-          )}
-        </div>
-      </section>
+      <AgentHero a={a} />
 
-      {/* What they help with */}
-      <section className="section">
+      {/* What they help with: pick a subject */}
+      <section className="section" id="help">
         <div className="container">
           <Reveal className="mb-12 max-w-[720px]">
             <h2 className="display">What {first} can help you with.</h2>
-            <p className="lead mt-5 text-ink-soft">One advisor for the decisions that protect your family and your retirement.</p>
+            <p className="lead mt-5 text-ink-soft">Pick a subject to see what it covers and who it suits.</p>
           </Reveal>
-          <Stagger as="ul" className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {solutions.map((s) => (
-              <Item as="li" key={s.slug} className="card rounded-[24px] p-7">
-                <h3 className="display-sm">{s.title}</h3>
-                <p className="mt-2 text-[17px] text-ink-soft">{s.short}</p>
-                <Link href={`/solutions/${s.slug}`} className="link mt-5 text-[16px]">How it works <ArrowRight size={15} /></Link>
-              </Item>
-            ))}
-          </Stagger>
+          <Reveal delay={0.1}><AgentExplorer firstName={first} /></Reveal>
         </div>
+      </section>
+
+      {/* Independent: many carriers */}
+      <section className="ag-indep">
+        <div className="container">
+          <ScrollWords as="h2" className="ag-indep-line" text={`${first} does not work for one insurance company. NXT is independent, so ${first} compares many of them and shows you what fits.`} />
+        </div>
+        <CarrierStream />
       </section>
 
       {/* How it goes, in order */}
       <section className="section bg-stone">
         <div className="container max-w-[860px]">
           <Reveal><h2 className="display">How working with {first} goes.</h2></Reveal>
-          <Stagger as="ol" className="mt-12 space-y-5">
-            {STEPS(first).map((step, i) => (
-              <Item as="li" key={step.title} className="flex items-start gap-5 rounded-2xl border border-rule bg-white p-6">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-midnight text-sm font-semibold text-sunrise">{i + 1}</span>
-                <div><h3 className="text-lg font-semibold text-midnight">{step.title}</h3><p className="mt-1 text-[17px] text-ink-soft">{step.desc}</p></div>
-              </Item>
-            ))}
-          </Stagger>
+          <AgentSteps steps={STEPS(first)} />
         </div>
       </section>
 
@@ -144,6 +117,8 @@ export default async function AgentPublicPage({ params }: Props) {
           </Stagger>
         </div>
       </section>
+
+      <AgentDock a={a} />
 
       <section className="bg-cream py-8">
         <div className="container"><p className="max-w-[820px] text-sm text-ink-soft">{a.name} is an independent advisor with NXT Financial Group. Products and their availability vary by state and by insurance company.</p></div>
