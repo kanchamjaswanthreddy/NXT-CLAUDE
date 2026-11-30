@@ -98,6 +98,9 @@ const logoMap: Record<string, string> = {
   'liberty-bankers': '/logos/liberty-bankers.webp',
   'silac': '/logos/silac.webp',
   'revol-one': '/logos/revol-one.webp',
+  'gbu': '/logos/gbu.webp',
+  'united-life': '/logos/united-life.webp',
+  'legacy-marketing': '/logos/legacy-marketing.webp',
 }
 
 /** Slugs whose logo SVGs are white-on-transparent — need CSS invert on light backgrounds */
