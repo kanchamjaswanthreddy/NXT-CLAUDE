@@ -41,7 +41,7 @@ const ADVANTAGES = [
   { title: 'No quota with any of them', text: 'A captive agent recommends from one company’s products and works toward a sales quota. We carry no quota with any carrier.' },
   { title: 'No cost to you', text: 'We are compensated by the carrier that issues your policy or contract. You never pay us a fee, and our compensation does not change the rate you receive.' },
   { title: 'One advisor who stays', text: 'The person who meets you first is the person who places your coverage, reviews it with you every year and picks up the phone when something changes.' },
-  { title: 'Licensed in all 50 states', text: 'Our headquarters is in Malden, Massachusetts, and we are licensed to serve clients across the country.' },
+  { title: 'Licensed nationwide, all 50 states', text: 'Our headquarters is in Malden, Massachusetts, and we are licensed to serve clients across the country.' },
 ]
 
 const SOLUTION_ALT: Record<string, string> = {
@@ -76,7 +76,7 @@ const STATEMENT_WORDS = STATEMENT.reduce((n, p) => n + p.text.split(' ').length,
 const NUMBERS = [
   { value: 1, suffix: ' day', label: 'To hear back from us', h: 30 },
   { value: 5, suffix: '', label: 'Disciplines, practiced daily', h: 50 },
-  { value: 50, suffix: '', label: 'States licensed', h: 75 },
+  { value: 50, suffix: ' states', label: 'Licensed nationwide', h: 75 },
   { value: 70, suffix: '+', label: 'Carrier partners', h: 100 },
 ]
 
@@ -195,7 +195,7 @@ export default function Preview() {
           </div>
           <div className="pv-hero-foot">
             <div className="pv-wrap pv-hero-strip">
-              <p className="pv-mono pv-hero-facts"><span>Licensed in 50 states</span><span>No cost to you</span></p>
+              <p className="pv-mono pv-hero-facts"><span>Licensed nationwide, 50 states</span><span>No cost to you</span></p>
               <div className="pv-ticker">
                 <p className="pv-mono">Carriers we compare</p>
                 <div className="pv-ticker-win"><ul>{tickerItems(false)}{tickerItems(true)}</ul></div>

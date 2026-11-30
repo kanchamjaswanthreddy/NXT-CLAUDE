@@ -171,6 +171,9 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* P.R.O.T.E.C.T Values */}
+      <Protect values={PROTECT_VALUES} />
+
       {/* What Makes NXT Different */}
       <section className="section">
         <div className="container">
@@ -216,9 +219,6 @@ export default function AboutPage() {
           </Reveal>
         </div>
       </section>
-
-      {/* P.R.O.T.E.C.T Values */}
-      <Protect values={PROTECT_VALUES} />
 
       {/* Leadership */}
       <section id="team" className="section">

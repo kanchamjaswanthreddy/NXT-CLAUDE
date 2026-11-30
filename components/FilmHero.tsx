@@ -43,7 +43,7 @@ export default function FilmHero() {
         <motion.div className="hero-actions" style={fx ? { opacity: copyOpacity, visibility: reach } : undefined}>
           <Link href="/contact" className="btn btn-primary rise" style={css({ '--i': 5 })}>Book a free consultation</Link>
           <Link href="/solutions" className="btn btn-ghost rise" style={css({ '--i': 6 })}>Explore solutions</Link>
-          <p className="hero-sub rise" style={css({ '--i': 7 })}>A-rated carriers only. Licensed in 50 states. No cost to you.</p>
+          <p className="hero-sub rise" style={css({ '--i': 7 })}>A-rated carriers only. Licensed nationwide, all 50 states. No cost to you.</p>
         </motion.div>
       </div>
     </section>
