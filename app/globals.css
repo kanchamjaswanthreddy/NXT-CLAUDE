@@ -919,6 +919,21 @@ html.lenis.lenis-stopped { overflow: hidden; }
 .ag-reason h3 { font-size: 1.1875rem; font-weight: 600; letter-spacing: -.02em; }
 .ag-reason p { margin-top: .3rem; font-size: 1.0625rem; color: rgba(255, 255, 255, .78); }
 
+/* social profile buttons */
+.ag-social { display: flex; flex-wrap: wrap; gap: 10px; }
+.ag-social a { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .22); color: #fff; transition: background-color .25s, border-color .25s, color .25s, translate .45s var(--ease-out-expo), box-shadow .3s; }
+.ag-social[data-tone="light"] a { background: var(--color-midnight); border-color: var(--color-midnight); }
+.ag-social a:hover { background: var(--brand); border-color: var(--brand); color: var(--on-brand); translate: 0 -4px; box-shadow: 0 16px 30px -14px var(--brand); }
+.ag-social a:focus-visible { outline: 3px solid var(--color-sunrise); outline-offset: 3px; }
+.ag-social li { animation: ag-pop .6s var(--ease-out-expo) both; }
+.ag-social li:nth-child(2) { animation-delay: 80ms; } .ag-social li:nth-child(3) { animation-delay: 160ms; } .ag-social li:nth-child(4) { animation-delay: 240ms; }
+@keyframes ag-pop { from { opacity: 0; scale: .6; } }
+.ag-contact { align-items: center; }
+.ag-contact-social:empty { display: none; }
+.ag-contact-social { margin-left: auto; }
+@media (max-width: 860px) { .ag-contact-social { margin-left: 0; flex-basis: 100%; } }
+@media (prefers-reduced-motion: reduce) { .ag-social li { animation: none; } .ag-social a:hover { translate: 0 0; } }
+
 /* contact bar */
 .ag-dock { position: fixed; z-index: 60; left: 50%; bottom: max(34px, calc(env(safe-area-inset-bottom) + 16px)); translate: -50% 0; display: flex; align-items: center; gap: 10px; max-width: calc(100vw - 24px); padding: 8px 8px 8px 10px; border-radius: 999px; background: rgba(12, 16, 34, .94); color: #fff; box-shadow: 0 24px 60px -20px rgba(0, 0, 0, .6); backdrop-filter: blur(14px); }
 .ag-dock img { flex: none; width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid var(--color-sunrise); }

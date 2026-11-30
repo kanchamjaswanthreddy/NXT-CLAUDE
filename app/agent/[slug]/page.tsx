@@ -10,6 +10,7 @@ import AgentExplorer from '@/components/agent/AgentExplorer'
 import AgentSteps from '@/components/agent/AgentSteps'
 import AgentDock from '@/components/agent/AgentDock'
 import CarrierStream from '@/components/agent/CarrierStream'
+import SocialLinks from '@/components/agent/SocialLinks'
 import { getAgentPage } from '@/lib/agent-page'
 
 // One page per advisor: nxtfinancialgroup.com/agent/<name>. The layout and words are the same for
@@ -91,6 +92,7 @@ export default async function AgentPublicPage({ params }: Props) {
               {a.phone && <li><Phone size={20} aria-hidden="true" /><a href={`tel:${a.phone.replace(/[^\d+]/g, '')}`}>{a.phone}</a></li>}
               {a.city && <li><MapPin size={20} aria-hidden="true" /><span>{a.city}</span></li>}
             </ul>
+            <SocialLinks socials={a.socials} name={first} tone="light" className="mt-7" />
           </Reveal>
           <Reveal delay={0.1}><AgentContactForm firstName={first} action={a.contactUrl} /></Reveal>
         </div>

@@ -3,6 +3,7 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'framer-motion'
 import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react'
 import type { AgentPage } from '@/lib/agent-page'
+import SocialLinks from '@/components/agent/SocialLinks'
 
 const TOPICS = ['life insurance', 'retirement income', 'Medicare', 'long-term care', 'protecting a paycheck', 'home and auto']
 const i = (n: number) => ({ '--i': n }) as CSSProperties
@@ -67,6 +68,7 @@ export default function AgentHero({ a }: { a: AgentPage }) {
           <ul className="ag-contact rise" style={i(words.length + 8)}>
             {a.email && <li><a href={`mailto:${a.email}`}><Mail size={18} aria-hidden="true" />{a.email}</a></li>}
             {a.phone && <li><a href={`tel:${a.phone.replace(/[^\d+]/g, '')}`}><Phone size={18} aria-hidden="true" />{a.phone}</a></li>}
+            <li className="ag-contact-social"><SocialLinks socials={a.socials} name={a.firstName} /></li>
           </ul>
         </div>
 
