@@ -3,7 +3,7 @@
 
 export const CRM = (process.env.CRM_URL ?? 'https://crm.nxtfinancialgroup.com').replace(/\/$/, '')
 
-export type AgentSocials = Partial<Record<'facebook' | 'instagram' | 'x' | 'tiktok', string>>
+export type AgentSocials = Partial<Record<'facebook' | 'instagram' | 'x' | 'tiktok' | 'youtube' | 'linkedin', string>>
 
 export interface AgentPage {
   slug: string
@@ -22,14 +22,14 @@ export interface AgentPage {
 }
 
 // Belt and braces: the back office already checks these, but nothing is linked from this site unless it is an https address on the network itself.
-const SOCIAL_HOSTS: Record<string, string[]> = { facebook: ['facebook.com', 'fb.com'], instagram: ['instagram.com'], x: ['x.com', 'twitter.com'], tiktok: ['tiktok.com'] }
+const SOCIAL_HOSTS: Record<string, string[]> = { facebook: ['facebook.com', 'fb.com'], instagram: ['instagram.com'], x: ['x.com', 'twitter.com'], tiktok: ['tiktok.com'], youtube: ['youtube.com'], linkedin: ['linkedin.com'] }
 function cleanSocials(raw: unknown): AgentSocials {
   const out: AgentSocials = {}
   if (!raw || typeof raw !== 'object') return out
   for (const key of Object.keys(SOCIAL_HOSTS) as (keyof AgentSocials)[]) {
     const v = (raw as Record<string, unknown>)[key]
     if (typeof v !== 'string') continue
-    try { const u = new URL(v); if (u.protocol === 'https:' && SOCIAL_HOSTS[key].includes(u.hostname.replace(/^(www|m|mobile|web|l)\./, ''))) out[key] = u.toString() } catch { /* not a link: leave it out */ }
+    try { const u = new URL(v); if (u.protocol === 'https:' && SOCIAL_HOSTS[key].some((h) => u.hostname === h || u.hostname.endsWith(`.${h}`))) out[key] = u.toString() } catch { /* not a link: leave it out */ }
   }
   return out
 }
