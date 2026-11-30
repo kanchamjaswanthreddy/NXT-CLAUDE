@@ -82,6 +82,22 @@ const logoMap: Record<string, string> = {
   'neptune': '/logos/neptune.png',
   'national-life-group': '/logos/national-life-group.png',
   'lafayette': '/logos/lafayette.svg',
+  // Captured from each carrier's own website, November 2026
+  'new-york-life': '/logos/new-york-life.webp',
+  'cincinnati-life': '/logos/cincinnati-life.webp',
+  'talcott': '/logos/talcott.webp',
+  'reliance-standard': '/logos/reliance-standard.webp',
+  'national-western': '/logos/national-western.webp',
+  'elco-mutual': '/logos/elco-mutual.webp',
+  'atlantic-coast': '/logos/atlantic-coast.webp',
+  'sentinel-security': '/logos/sentinel-security.webp',
+  'cl-life': '/logos/cl-life.webp',
+  'guaranty-income': '/logos/guaranty-income.webp',
+  'ibexis': '/logos/ibexis.webp',
+  'knighthead': '/logos/knighthead.webp',
+  'liberty-bankers': '/logos/liberty-bankers.webp',
+  'silac': '/logos/silac.webp',
+  'revol-one': '/logos/revol-one.webp',
 }
 
 /** Slugs whose logo SVGs are white-on-transparent — need CSS invert on light backgrounds */
@@ -90,6 +106,33 @@ export const whiteLogos = new Set(['athene', 'brighthouse', 'oneamerica', 'prote
 const c = (slug: string, name: string, rating?: string): Carrier => ({ slug, name, rating, logo: logoMap[slug] })
 
 export const carrierGroups: CarrierGroup[] = [
+  // Life carriers from the NXT Life Comp Grid. The first twelve are NXT's top life partners, in order.
+  { key: 'life', title: 'Life insurance', solution: 'life-insurance', carriers: [
+    c('fg', 'F&G (Fidelity & Guaranty Life)', 'A'),
+    c('corebridge', 'Corebridge Financial', 'A'),
+    c('national-life-group', 'National Life Group', 'A'),
+    c('transamerica', 'Transamerica', 'A'),
+    c('nationwide', 'Nationwide', 'A+'),
+    c('north-american', 'North American', 'A+'),
+    c('prudential', 'Prudential', 'A+'),
+    c('allianz', 'Allianz Life', 'A+'),
+    c('massmutual', 'MassMutual', 'A++'),
+    c('mutual-of-omaha', 'Mutual of Omaha', 'A+'),
+    c('john-hancock', 'John Hancock', 'A+'),
+    c('lincoln', 'Lincoln Financial Group', 'A'),
+    c('ameritas', 'Ameritas', 'A'),
+    c('banner', 'Banner Life', 'A'),
+    c('cincinnati-life', 'Cincinnati Life'),
+    c('columbus-life', 'Columbus Life'),
+    c('foresters', 'Foresters Financial', 'A'),
+    c('lafayette', 'Lafayette Life'),
+    c('securian', 'Minnesota Life (Securian)', 'A+'),
+    c('new-york-life', 'New York Life'),
+    c('pacific-life', 'Pacific Life', 'A+'),
+    c('principal', 'Principal', 'A+'),
+    c('protective', 'Protective Life', 'A+'),
+    c('symetra', 'Symetra', 'A'),
+  ]},
   // Annuity carriers from the NXT Annuity Comp Grid. The first ten are NXT's top annuity partners, in order;
   // the rest follow alphabetically. Carriers with no logo file show their name as a wordmark.
   { key: 'annuities', title: 'Annuities', solution: 'annuities', carriers: [
@@ -143,33 +186,6 @@ export const carrierGroups: CarrierGroup[] = [
     c('talcott', 'Talcott Resolution'),
     c('united-life', 'United Life'),
     c('upstream-life', 'Upstream Life'),
-  ]},
-  // Life carriers from the NXT Life Comp Grid. The first twelve are NXT's top life partners, in order.
-  { key: 'life', title: 'Life insurance', solution: 'life-insurance', carriers: [
-    c('fg', 'F&G (Fidelity & Guaranty Life)', 'A'),
-    c('corebridge', 'Corebridge Financial', 'A'),
-    c('national-life-group', 'National Life Group', 'A'),
-    c('transamerica', 'Transamerica', 'A'),
-    c('nationwide', 'Nationwide', 'A+'),
-    c('north-american', 'North American', 'A+'),
-    c('prudential', 'Prudential', 'A+'),
-    c('allianz', 'Allianz Life', 'A+'),
-    c('massmutual', 'MassMutual', 'A++'),
-    c('mutual-of-omaha', 'Mutual of Omaha', 'A+'),
-    c('john-hancock', 'John Hancock', 'A+'),
-    c('lincoln', 'Lincoln Financial Group', 'A'),
-    c('ameritas', 'Ameritas', 'A'),
-    c('banner', 'Banner Life', 'A'),
-    c('cincinnati-life', 'Cincinnati Life'),
-    c('columbus-life', 'Columbus Life'),
-    c('foresters', 'Foresters Financial', 'A'),
-    c('lafayette', 'Lafayette Life'),
-    c('securian', 'Minnesota Life (Securian)', 'A+'),
-    c('new-york-life', 'New York Life'),
-    c('pacific-life', 'Pacific Life', 'A+'),
-    c('principal', 'Principal', 'A+'),
-    c('protective', 'Protective Life', 'A+'),
-    c('symetra', 'Symetra', 'A'),
   ]},
   { key: 'care', title: 'Care planning', solution: 'care-planning', carriers: [
     c('mutual-of-omaha', 'Mutual of Omaha', 'A+'),
