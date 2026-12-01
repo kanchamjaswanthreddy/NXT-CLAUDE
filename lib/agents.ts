@@ -48,7 +48,8 @@ export const agents: Agent[] = [
   { name: 'Jessica Oliveira', rank: 'Financial Associate', city: 'Manchester', state: 'New Hampshire', phone: '', email: '', image: '/images/agents/jessica-oliveira.jpeg' },
   { name: 'Arjun Khadka', rank: 'Financial Associate', city: 'Malden', state: 'Massachusetts', phone: '', email: '', image: '/images/agents/arjun-khadka.jpeg' },
   { name: 'Dulce Calva Romero', rank: 'Financial Associate', city: 'Jamaica', state: 'New York', phone: '', email: '', image: '/images/agents/dulce-calva-romero.jpeg' },
-  { name: 'Nima Pradhan', rank: 'Financial Associate', city: 'Albany', state: 'New York', phone: '', email: '', image: '/images/agents/nima-pradhan.jpeg' },
+  { name: 'Nima Pradhan', rank: 'Financial Director', city: 'Albany', state: 'New York', phone: '', email: '', image: '/images/agents/nima-pradhan.jpeg' },
+  { name: 'Shaquan Coke', rank: 'Financial Associate', city: 'Paterson', state: 'New Jersey', phone: '', email: '', image: '/images/agents/shaquan-coke.jpeg' },
 ]
 
 export function getAgentsByState(): Record<string, Agent[]> {
