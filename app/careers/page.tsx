@@ -24,7 +24,7 @@ const TOP_REASONS = [
   {
     icon: TrendingUp,
     title: 'Higher income ceiling',
-    desc: 'Start at 75% and grow to a 130% personal contract, plus 30% total override. Your ceiling is 160% total field compensation.',
+    desc: 'Commission contracts from 75% to 120%, with bonus up to 130%, plus up to 30% total override. Your ceiling is 160% total field compensation.',
   },
   {
     icon: DollarSign,
