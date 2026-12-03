@@ -4,7 +4,7 @@ import SolutionCards from '@/components/SolutionCards'
 
 export const metadata: Metadata = {
   title: 'Insurance Solutions — 6 Disciplines',
-  description: 'Annuities, life insurance, care planning, Medicare planning, disability income and home & auto insurance. Six disciplines, 70+ carriers, one IMO.',
+  description: 'Life insurance, annuities, care planning, Medicare planning, disability income and home & auto insurance. Six disciplines, 70+ carriers, one IMO.',
   alternates: { canonical: 'https://www.nxtfinancialgroup.com/solutions' },
 }
 

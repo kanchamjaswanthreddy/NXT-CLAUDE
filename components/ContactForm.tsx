@@ -4,8 +4,8 @@ import { useSearchParams } from 'next/navigation'
 import SuccessCard from '@/components/SuccessCard'
 
 const COVERAGE_TYPES = [
-  'Annuities / retirement income',
   'Life insurance',
+  'Annuities / retirement income',
   'Care planning (long-term care)',
   'Medicare planning',
   'Disability income',

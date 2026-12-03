@@ -55,7 +55,7 @@ export default function PageHero({ eyebrow, title, intro, image, imageAlt = '', 
       </div>
       <ul className="ph-facts rise" style={i(words.length * 0.6 + 6)}>
         <li><b>{own ?? '70+'}</b>{own ? `${eyebrow?.toLowerCase().replace(' planning', '').replace(' insurance', '')} carriers compared` : 'carriers compared'}</li>
-        <li><b>50</b>states, licensed nationwide</li>
+        <li><b>Licensed</b>nationwide</li>
         <li><b>$0</b>cost to you</li>
       </ul>
       <ScrollVars />

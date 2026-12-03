@@ -19,7 +19,7 @@ import { allCarriers, carrierGroups, whiteLogos } from '@/lib/carriers'
 
 export const metadata: Metadata = {
   title: 'NXT Financial Group | IMO — Independent Marketing Organization',
-  description: 'NXT Financial Group is a leading IMO (Independent Marketing Organization) comparing 70+ top-rated insurance carriers. Annuities, life insurance, Medicare, disability, care planning and home & auto — all 50 states.',
+  description: 'NXT Financial Group is a leading IMO (Independent Marketing Organization) comparing 70+ top-rated insurance carriers. Life insurance, annuities, Medicare, disability, care planning and home & auto Licensed nationwide.',
   openGraph: { title: 'NXT Financial Group | IMO — Independent Marketing Organization', description: 'Compare 70+ carriers across 6 insurance disciplines. One advisor, one plan, every option.', images: ['/og-image.png'] },
   alternates: { canonical: 'https://www.nxtfinancialgroup.com' },
 }
@@ -32,7 +32,7 @@ const homeFaqJsonLd = {
     { '@type': 'Question', name: 'Are you tied to one insurance company?', acceptedAnswer: { '@type': 'Answer', text: 'No. We are independent and hold appointments with many carriers rated A- or better by AM Best. We carry no quota with any of them, so the recommendation is the one that fits.' } },
     { '@type': 'Question', name: 'I am turning 65. When should I call?', acceptedAnswer: { '@type': 'Answer', text: 'Ideally three to six months before your birthday. Your initial enrollment window opens three months before the month you turn 65 and closes three months after.' } },
     { '@type': 'Question', name: 'Can you review policies I already own?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. A policy review is often the most useful first meeting: we look at what you have, what it costs and whether it still does the job.' } },
-    { '@type': 'Question', name: 'Where are you licensed?', acceptedAnswer: { '@type': 'Answer', text: 'Our headquarters is in Malden, Massachusetts, and we are licensed to serve clients in all 50 states.' } },
+    { '@type': 'Question', name: 'Where are you licensed?', acceptedAnswer: { '@type': 'Answer', text: 'Our headquarters is in Malden, Massachusetts, and we are licensed nationwide.' } },
   ],
 }
 
@@ -54,8 +54,8 @@ const SCENES: Scene[] = ([
 }))
 
 const SITUATIONS: { title: string; slug: string; icon: LucideIcon }[] = [
-  { title: 'Retiring within ten years', slug: 'annuities', icon: Sunrise },
   { title: 'Protecting a family', slug: 'life-insurance', icon: Users },
+  { title: 'Retiring within ten years', slug: 'annuities', icon: Sunrise },
   { title: 'Turning 65', slug: 'medicare-planning', icon: CalendarCheck },
   { title: 'Thinking about future care', slug: 'care-planning', icon: HeartHandshake },
   { title: 'Living on one paycheck', slug: 'disability-income', icon: Wallet },
@@ -69,7 +69,7 @@ const STEPS = [
   ['Review', 'The person who met you first goes through the plan with you every year.'],
 ]
 
-const STATS = [[50, ' states', 'Licensed nationwide'], [6, '', 'Disciplines, practiced daily'], [1, ' day', 'To hear back from us']] as const
+const STATS = [[70, '+', 'Carriers, licensed nationwide'], [6, '', 'Disciplines, practiced daily'], [1, ' day', 'To hear back from us']] as const
 const PLAN = ['Guaranteed income sized to your essentials', 'A funded long-term care plan', 'Medicare that keeps your doctors', 'Life insurance sized honestly, not by rule of thumb']
 const CAPTIVE = ['Recommends from one company’s products', 'Works toward a sales quota', 'Starts the conversation with the product']
 const INDEPENDENT = ['Recommends from every carrier on the list', 'Carries no quota with any of them', 'Starts with your income gap, your health, your family, your timeline']

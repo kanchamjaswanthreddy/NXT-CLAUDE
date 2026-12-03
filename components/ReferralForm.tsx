@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 import FormSuccess from './FormSuccess'
-const COVERAGE = ['Not sure / a full review', 'Annuities / retirement income', 'Life insurance', 'Care planning', 'Medicare planning', 'Disability income']
+const COVERAGE = ['Not sure / a full review', 'Life insurance', 'Annuities / retirement income', 'Care planning', 'Medicare planning', 'Disability income']
 export default function ReferralForm() {
   const [f, setF] = useState({ yourName: '', yourEmail: '', refName: '', refEmail: '', refPhone: '', coverage: COVERAGE[0], notes: '' })
   const [done, setDone] = useState(false)

@@ -120,7 +120,7 @@ export default function Hub({ tiles, total }: { tiles: HubTile[]; total: string 
           <p className="hub-h">Compare them all with one advisor<span className="dot">.</span></p>
           <p className="hub-old"><span><b>1</b> carrier</span> with a captive agent</p>
           <p className="hub-new"><b>{live ? count : goal}{suffix}</b><span>carriers</span></p>
-          <p className="hub-note"><span className="hub-save">No cost to you</span>A-rated carriers only, licensed nationwide in all 50 states</p>
+          <p className="hub-note"><span className="hub-save">No cost to you</span>A-rated carriers only, licensed nationwide</p>
         </div>
       </div>
     </section>

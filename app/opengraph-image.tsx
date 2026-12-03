@@ -118,7 +118,7 @@ export default async function OGImage() {
             {[
               ['70+', 'Carriers'],
               ['6', 'Disciplines'],
-              ['50', 'States'],
+              ['USA', 'Licensed nationwide'],
             ].map(([num, label]) => (
               <div
                 key={label}

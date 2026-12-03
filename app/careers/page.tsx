@@ -15,15 +15,15 @@ export const metadata: Metadata = {
 }
 
 const POSITIONS = [
-  { title: 'Financial Associate', location: 'Remote — All States', type: 'Full-time', dept: 'Field Sales' },
+  { title: 'Financial Associate', location: 'Remote, nationwide', type: 'Full-time', dept: 'Field Sales' },
   { title: 'Senior Financial Associate', location: 'Malden, MA / Remote', type: 'Full-time', dept: 'Field Sales' },
-  { title: 'Financial Director', location: 'Remote — All States', type: 'Full-time', dept: 'Field Leadership' },
-  { title: 'Senior Financial Director', location: 'Remote — All States', type: 'Full-time', dept: 'Field Leadership' },
+  { title: 'Financial Director', location: 'Remote, nationwide', type: 'Full-time', dept: 'Field Leadership' },
+  { title: 'Senior Financial Director', location: 'Remote, nationwide', type: 'Full-time', dept: 'Field Leadership' },
   { title: 'Commission Planning Analyst', location: 'Malden, MA / Remote', type: 'Full-time', dept: 'Finance & Operations' },
   { title: 'Director of Compliance & Licensing', location: 'Malden, MA', type: 'Full-time', dept: 'Compliance' },
   { title: 'Carrier Relations Manager', location: 'Malden, MA / Remote', type: 'Full-time', dept: 'Business Development' },
-  { title: 'Head of Recruiting & Agent Development', location: 'Remote — All States', type: 'Full-time', dept: 'Talent & Growth' },
-  { title: 'Marketing & Brand Strategist', location: 'Remote — All States', type: 'Full-time', dept: 'Marketing' },
+  { title: 'Head of Recruiting & Agent Development', location: 'Remote, nationwide', type: 'Full-time', dept: 'Talent & Growth' },
+  { title: 'Marketing & Brand Strategist', location: 'Remote, nationwide', type: 'Full-time', dept: 'Marketing' },
   { title: 'Operations & New Business Coordinator', location: 'Malden, MA', type: 'Full-time', dept: 'Finance & Operations' },
 ] as const
 

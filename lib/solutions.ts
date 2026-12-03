@@ -14,21 +14,7 @@ export interface Solution {
 
 export const solutions: Solution[] = [
   {
-    slug: 'annuities', index: 'I', title: 'Annuities', short: 'Guaranteed income you cannot outlive.',
-    headline: 'Turn savings into income that arrives every month, for life.',
-    intro: 'An annuity converts part of what you have saved into a contractual promise from an insurance company: a rate you can count on, principal that is protected from market losses, or a paycheck that continues as long as you do. We compare contracts from the highest-rated carriers and explain every term before you sign one.',
-    image: '/media/retirement.jpg',
-    sub: [
-      { name: 'Fixed annuities', summary: 'A guaranteed interest rate for a set term, similar to a CD but tax-deferred.' },
-      { name: 'Multi-year guaranteed (MYGA)', summary: 'Lock a fixed rate for three to ten years with full principal protection.' },
-      { name: 'Fixed indexed annuities', summary: 'Growth linked to a market index with a floor that protects you from losses.' },
-      { name: 'Income riders', summary: 'Add a guaranteed lifetime withdrawal benefit that pays whether the account balance is up or down.' },
-    ],
-    fit: ['You are within ten years of retirement and want a floor under part of your savings', 'You want a predictable income stream alongside Social Security', 'You have money in a CD or money market and want tax deferral and a better rate'],
-    process: ['We review your income needs, timeline and existing accounts', 'We compare rates, caps and rider costs across carriers side by side', 'You choose; we handle the application, transfer and delivery'],
-  },
-  {
-    slug: 'life-insurance', index: 'II', title: 'Life Insurance', short: 'Protection for the people who depend on you.',
+    slug: 'life-insurance', index: 'I', title: 'Life Insurance', short: 'Protection for the people who depend on you.',
     headline: 'The right amount, from the right carrier, at a price that fits.',
     intro: 'Life insurance replaces your income, clears your mortgage and funds your children\'s education if you are not there to do it. Some policies also build cash value you can use while you are alive. We place term, permanent and indexed policies with carriers rated A or better and help you size coverage honestly, not by rule of thumb.',
     image: '/media/family.jpg',
@@ -40,6 +26,20 @@ export const solutions: Solution[] = [
     ],
     fit: ['You have a mortgage, young children or a spouse who depends on your income', 'You want a tax-advantaged place to build cash value', 'You want to leave a legacy or cover estate costs for your heirs'],
     process: ['We calculate what your family would actually need using the DIME method', 'We shop carriers for your health profile and preferred policy type', 'We manage underwriting and deliver the policy'],
+  },
+  {
+    slug: 'annuities', index: 'II', title: 'Annuities', short: 'Guaranteed income you cannot outlive.',
+    headline: 'Turn savings into income that arrives every month, for life.',
+    intro: 'An annuity converts part of what you have saved into a contractual promise from an insurance company: a rate you can count on, principal that is protected from market losses, or a paycheck that continues as long as you do. We compare contracts from the highest-rated carriers and explain every term before you sign one.',
+    image: '/media/retirement.jpg',
+    sub: [
+      { name: 'Fixed annuities', summary: 'A guaranteed interest rate for a set term, similar to a CD but tax-deferred.' },
+      { name: 'Multi-year guaranteed (MYGA)', summary: 'Lock a fixed rate for three to ten years with full principal protection.' },
+      { name: 'Fixed indexed annuities', summary: 'Growth linked to a market index with a floor that protects you from losses.' },
+      { name: 'Income riders', summary: 'Add a guaranteed lifetime withdrawal benefit that pays whether the account balance is up or down.' },
+    ],
+    fit: ['You are within ten years of retirement and want a floor under part of your savings', 'You want a predictable income stream alongside Social Security', 'You have money in a CD or money market and want tax deferral and a better rate'],
+    process: ['We review your income needs, timeline and existing accounts', 'We compare rates, caps and rider costs across carriers side by side', 'You choose; we handle the application, transfer and delivery'],
   },
   {
     slug: 'care-planning', index: 'III', title: 'Care Planning', short: 'A plan for long-term care that protects your savings.',

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 const BENEFITS = [
   { icon: TrendingUp, title: '75% to 120% contracts', desc: 'With bonus up to 130%. Your ceiling is 160% total field compensation.' },
-  { icon: Users, title: '70+ carrier appointments', desc: 'Annuities, life, Medicare, disability income from top-rated carriers nationwide.' },
+  { icon: Users, title: '70+ carrier appointments', desc: 'Life, annuities, Medicare, disability income from top-rated carriers nationwide.' },
   { icon: BookOpen, title: 'Training & mentorship', desc: 'NXT University, licensing support, product training, and a dedicated upline.' },
   { icon: Shield, title: 'You own your book', desc: 'Your clients, your relationships. Immediate release — no lock-in, no non-competes.' },
 ]

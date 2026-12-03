@@ -11,8 +11,8 @@ import { useRamp } from '@/lib/ramp'
  */
 const PARTS: { text: string; href?: string }[] = [
   { text: 'An independent agency for the five decisions that shape retirement:' },
-  { text: 'annuities,', href: '/solutions/annuities' },
   { text: 'life insurance,', href: '/solutions/life-insurance' },
+  { text: 'annuities,', href: '/solutions/annuities' },
   { text: 'care planning,', href: '/solutions/care-planning' },
   { text: 'Medicare', href: '/solutions/medicare-planning' },
   { text: 'and' },

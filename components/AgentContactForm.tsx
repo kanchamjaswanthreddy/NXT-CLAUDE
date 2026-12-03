@@ -4,7 +4,7 @@ import { motion, useReducedMotion } from 'framer-motion'
 import { Check } from 'lucide-react'
 import SuccessCard from '@/components/SuccessCard'
 
-const TOPICS = ['Annuities', 'Life Insurance', 'Care Planning', 'Medicare Planning', 'Disability Income', 'Home & Auto', 'Not sure yet']
+const TOPICS = ['Life Insurance', 'Annuities', 'Care Planning', 'Medicare Planning', 'Disability Income', 'Home & Auto', 'Not sure yet']
 
 /** "Ask for a consultation" on an advisor's page. It goes straight to that advisor in the NXT back office. */
 export default function AgentContactForm({ firstName, action }: { firstName: string; action: string }) {

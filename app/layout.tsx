@@ -15,8 +15,8 @@ const SITE = 'https://www.nxtfinancialgroup.com'
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { default: 'NXT Financial Group | IMO — Independent Marketing Organization', template: '%s | NXT Financial Group — IMO' },
-  description: 'NXT Financial Group is a leading Independent Marketing Organization (IMO) comparing 70+ top-rated insurance carriers across annuities, life insurance, Medicare, disability, care planning and home & auto — serving families and advisors in all 50 states.',
-  keywords: ['IMO', 'Independent Marketing Organization', 'insurance brokerage', 'annuities', 'life insurance', 'Medicare', 'disability income', 'care planning', 'home and auto insurance', 'NXT Financial Group', 'independent insurance agent'],
+  description: 'NXT Financial Group is a leading Independent Marketing Organization (IMO) comparing 70+ top-rated insurance carriers across life insurance, annuities, Medicare, disability, care planning and home & auto — serving families and advisors nationwide.',
+  keywords: ['IMO', 'Independent Marketing Organization', 'insurance brokerage', 'life insurance', 'annuities', 'Medicare', 'disability income', 'care planning', 'home and auto insurance', 'NXT Financial Group', 'independent insurance agent'],
   openGraph: { type: 'website', siteName: 'NXT Financial Group', locale: 'en_US', images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'NXT Financial Group — Independent Marketing Organization (IMO)' }] },
   twitter: { card: 'summary_large_image', title: 'NXT Financial Group | IMO', description: 'Independent Marketing Organization comparing 70+ top-rated carriers across 6 insurance disciplines.' },
   icons: { icon: '/favicon.png', apple: '/favicon.png' },
@@ -31,7 +31,7 @@ const jsonLd = {
   alternateName: 'NXT Financial',
   url: SITE,
   logo: `${SITE}/logo.png`,
-  description: 'NXT Financial Group is an Independent Marketing Organization (IMO) comparing 70+ top-rated insurance carriers across annuities, life insurance, Medicare, disability, care planning and home & auto.',
+  description: 'NXT Financial Group is an Independent Marketing Organization (IMO) comparing 70+ top-rated insurance carriers across life insurance, annuities, Medicare, disability, care planning and home & auto.',
   foundingDate: '2020',
   areaServed: { '@type': 'Country', name: 'United States' },
   address: { '@type': 'PostalAddress', addressLocality: 'Malden', addressRegion: 'MA', addressCountry: 'US' },
@@ -43,7 +43,7 @@ const jsonLd = {
     'https://www.youtube.com/@NXTFinancialGroup',
   ],
   numberOfEmployees: { '@type': 'QuantitativeValue', minValue: 10, maxValue: 50 },
-  knowsAbout: ['Annuities', 'Life Insurance', 'Medicare Planning', 'Disability Income Insurance', 'Long-Term Care Planning', 'Home & Auto Insurance', 'Independent Marketing Organization'],
+  knowsAbout: ['Life Insurance', 'Annuities', 'Medicare Planning', 'Disability Income Insurance', 'Long-Term Care Planning', 'Home & Auto Insurance', 'Independent Marketing Organization'],
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

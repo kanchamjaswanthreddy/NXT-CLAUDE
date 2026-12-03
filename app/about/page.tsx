@@ -10,8 +10,8 @@ import { getAgentsByState } from '@/lib/agents'
 
 export const metadata: Metadata = {
   title: 'About — IMO Built for Advisors & Families',
-  description: 'NXT Financial Group is an Independent Marketing Organization (IMO) headquartered in Malden, Massachusetts. 70+ carrier appointments, 6 insurance disciplines, serving advisors and families across all 50 states.',
-  openGraph: { title: 'About NXT Financial Group — Independent Marketing Organization', description: 'Meet the IMO built for advisors and families. 70+ carriers, 6 disciplines, all 50 states.' },
+  description: 'NXT Financial Group is an Independent Marketing Organization (IMO) headquartered in Malden, Massachusetts. 70+ carrier appointments, 6 insurance disciplines, serving advisors and families nationwide.',
+  openGraph: { title: 'About NXT Financial Group — Independent Marketing Organization', description: 'Meet the IMO built for advisors and families. 70+ carriers, 6 disciplines, licensed nationwide.' },
   alternates: { canonical: 'https://www.nxtfinancialgroup.com/about' },
 }
 
