@@ -1,67 +1,18 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight, Briefcase, Layers, TrendingUp, DollarSign, RefreshCw, CalendarCheck, Shield, Zap, GraduationCap, Cloud } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import PageHero from '@/components/PageHero'
 import { Reveal, Stagger, Item } from '@/components/motion'
+import Reasons from '@/components/careers/Reasons'
+import Hybrid from '@/components/careers/Hybrid'
+import EarnHub from '@/components/careers/EarnHub'
+import { REASONS, MODELS, STREAMS, FINE_PRINT } from '@/lib/why-nxt'
 
 export const metadata: Metadata = {
   title: 'Careers — Join Our IMO',
   description:
     'Join NXT Financial Group, a growing Independent Marketing Organization (IMO). Explore careers in financial services — competitive commissions, 70+ carrier appointments, training and support.',
 }
-
-const TOP_REASONS = [
-  {
-    icon: Briefcase,
-    title: 'You OWN your book of business',
-    desc: 'Your clients, your relationships, your asset. Everything you build belongs to you — not the company.',
-  },
-  {
-    icon: Layers,
-    title: 'Deeper override structure',
-    desc: '8 tiers / 30% total generational override. The more you build your team, the more your income multiplies — for life.',
-  },
-  {
-    icon: TrendingUp,
-    title: 'Higher income ceiling',
-    desc: 'Commission contracts from 75% to 120%, with bonus up to 130%, plus up to 30% total override. Your ceiling is 160% total field compensation.',
-  },
-  {
-    icon: DollarSign,
-    title: '4+ income streams',
-    desc: 'Life, Health, Wealth, Medicare, Legacy Planning. Multiple ways to earn from every single client relationship.',
-  },
-  {
-    icon: RefreshCw,
-    title: 'Recurring commissions',
-    desc: 'Policies renew every year. Your income rebuilds itself automatically while you focus on growing.',
-  },
-  {
-    icon: CalendarCheck,
-    title: 'Paid every Friday',
-    desc: 'Weekly pay cycle, every Friday. No waiting. No monthly delays.',
-  },
-  {
-    icon: Shield,
-    title: 'Legacy and right-to-transfer',
-    desc: 'Build something you can pass down. NXT advisors can transfer their book of business to a family member or successor. Your equity is real.',
-  },
-  {
-    icon: Zap,
-    title: 'No desk fees. No mandatory meetings. No production minimums.',
-    desc: 'Build your business at your pace, on your terms, without pressure.',
-  },
-  {
-    icon: GraduationCap,
-    title: 'NXT University — 24/7 on-demand training',
-    desc: 'Licensing prep, product training, sales skills, leadership development. Everything you need, whenever you need it.',
-  },
-  {
-    icon: Cloud,
-    title: 'No office required — 100% cloud-based',
-    desc: 'Work from anywhere. No brick-and-mortar overhead, no commute, no assigned desk. Your office is wherever you are.',
-  },
-] as const
 
 const POSITIONS = [
   { title: 'Financial Associate', location: 'Remote — All States', type: 'Full-time', dept: 'Field Sales' },
@@ -86,32 +37,39 @@ export default function CareersPage() {
         image="/media/team.jpg"
       />
 
-      {/* Top 10 Reasons */}
-      <section className="section bg-stone">
+      {/* The NXT hybrid: four models, the best of each */}
+      <section className="section">
         <div className="container">
-          <Reveal className="mb-14 max-w-[720px]">
-            <p className="label-sm mb-5">Why NXT</p>
-            <h2 className="display">Top 10 reasons to work for NXT Financial Group.</h2>
+          <Reveal className="mx-auto mb-12 max-w-[820px] text-center">
+            <p className="label-sm mb-5">The NXT hybrid</p>
+            <h2 className="display">Four real models. NXT takes the best of each.</h2>
+            <p className="lead mx-auto mt-5 max-w-[640px] text-ink-soft">Each way of working in financial services has real strengths and real limits. NXT keeps the strengths and leaves the limits behind.</p>
+          </Reveal>
+          <Hybrid models={MODELS} />
+        </div>
+      </section>
+
+      {/* One platform, five ways to earn */}
+      <section className="section bg-midnight on-dark" data-tone="dark">
+        <div className="container">
+          <Reveal className="mx-auto mb-10 max-w-[820px] text-center">
+            <p className="label-sm mb-5">How the business works</p>
+            <h2 className="display">One platform, five ways to earn.</h2>
+          </Reveal>
+          <EarnHub streams={STREAMS} />
+          <p className="we-fine mt-10">{FINE_PRINT}</p>
+        </div>
+      </section>
+
+      {/* Twelve reasons */}
+      <section className="section bg-stone" id="reasons">
+        <div className="container">
+          <Reveal className="mb-12 max-w-[760px]">
+            <p className="label-sm mb-5">The case for NXT</p>
+            <h2 className="display">Twelve reasons to build with NXT.</h2>
           </Reveal>
 
-          <Stagger as="ol" className="grid grid-cols-1 gap-5 md:grid-cols-2">
-            {TOP_REASONS.map((reason, i) => {
-              const Icon = reason.icon
-              return (
-                <Item
-                  as="li"
-                  key={reason.title}
-                  className="card flex gap-5 rounded-[24px] p-7"
-                >
-                  <span className="shrink-0 font-display text-3xl font-semibold text-navy">{i + 1}.</span>
-                  <div className="flex-1">
-                    <h3 className="mb-2 text-[17px] font-semibold text-navy">{reason.title}</h3>
-                    <p className="text-[16px] leading-relaxed text-ink-soft">{reason.desc}</p>
-                  </div>
-                </Item>
-              )
-            })}
-          </Stagger>
+          <Reasons reasons={REASONS} />
 
           {/* The NXT Promise */}
           <Reveal className="mt-14">
