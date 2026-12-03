@@ -3,20 +3,27 @@
 
 export interface Reason { title: string; desc: string; proof: string; photo: string; focus?: string }
 
-/** Twelve reasons to build with NXT (deck slide 23). `photo` is a name under /media. */
+/**
+ * Twelve reasons to build with NXT (deck slide 23). `photo` is a name under /media.
+ * Four photographs are from Unsplash (free licence, no credit required), kept here for the record:
+ *   handshake     unsplash.com/photos/9h8Nhj8fy_E
+ *   unity         unsplash.com/photos/Y5bvRlcCx8k
+ *   learning      unsplash.com/photos/AHfRjkk8QcE
+ *   ground-floor  unsplash.com/photos/0DzlPvWFpgY
+ */
 export const REASONS: Reason[] = [
   { title: 'Own your book of business', desc: 'Your clients, your relationships, your asset. Everything you build belongs to you, not to a captive contract.', proof: 'Your clients stay yours', photo: 'family-advisor' },
-  { title: 'Ownership opportunities', desc: 'Leaders who qualify can hold a real ownership stake in the company they help grow, with dividends for Senior Financial Directors and above.', proof: 'For leaders who qualify', photo: 'atrium' },
+  { title: 'Ownership opportunities', desc: 'Leaders who qualify can hold a real ownership stake in the company they help grow, with dividends for Senior Financial Directors and above.', proof: 'For leaders who qualify', photo: 'handshake', focus: '50% 40%' },
   { title: 'Contracts up to 120% with bonus up to 130%', desc: 'Start at 75% and climb. Personal contracts reach 120%, and bonus takes the top rate to 130%.', proof: '75% to 120%, bonus to 130%', photo: 'advisors' },
   { title: '8 generations of overrides up to 30%', desc: 'When you build a team you earn on its sales, up to eight generations deep and 30% in total.', proof: '8 generations, 30% total', photo: 'team' },
   { title: 'Renewal income that keeps coming', desc: 'Policies renew every year. Trail income starts in month 13 and keeps arriving while you serve new families.', proof: 'Renewals from month 13', photo: 'retirement' },
   { title: '4+ income streams per client', desc: 'Life, health, wealth, Medicare and legacy planning. One relationship can be served, and paid, in several ways.', proof: 'Life, health, wealth, Medicare, legacy', photo: 'health' },
   { title: 'Legacy and transfer rights', desc: 'Build something you can pass on. If you retire, become disabled or pass away, your agency can keep paying you or the loved ones you choose.', proof: 'An agency you can pass on', photo: 'family', focus: '50% 62%' },
   { title: '100% virtual, no desk fees', desc: 'Work from anywhere. No office to rent, no desk fees and no commute. Your office is wherever you are.', proof: '$0 desk fees', photo: 'professional' },
-  { title: 'Profit sharing opportunities', desc: 'As the company grows, leaders who qualify share in the result of what they helped build.', proof: 'For leaders who qualify', photo: 'team-meeting' },
+  { title: 'Profit sharing opportunities', desc: 'As the company grows, leaders who qualify share in the result of what they helped build.', proof: 'For leaders who qualify', photo: 'unity', focus: '50% 62%' },
   { title: '70+ top-rated carriers', desc: 'A captive agent can offer one company. You shop more than 70 carriers for every client, on one platform.', proof: '70+ carriers, one platform', photo: 'knot' },
-  { title: 'NXT University training 24/7', desc: 'Licensing prep, product training, sales skills and leadership development, on demand whenever you need it.', proof: 'On demand, day or night', photo: 'desk' },
-  { title: 'Ground-floor opportunities', desc: 'NXT is building state by state. The people who start now help shape what the company becomes.', proof: 'Building state by state', photo: 'ground-floor' },
+  { title: 'NXT University training 24/7', desc: 'Licensing prep, product training, sales skills and leadership development, on demand whenever you need it.', proof: 'On demand, day or night', photo: 'learning', focus: '50% 18%' },
+  { title: 'Ground-floor opportunities', desc: 'NXT is building state by state. The people who start now help shape what the company becomes.', proof: 'Building state by state', photo: 'ground-floor', focus: '50% 25%' },
 ]
 
 export interface Model { name: string; kept: string; left: string; photo: string }
