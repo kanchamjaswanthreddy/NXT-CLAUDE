@@ -15,6 +15,7 @@ export const agents: Agent[] = [
   { name: 'Bimlesh Yadav (Marco Yadav)', rank: 'Financial Director', city: 'Pinole', state: 'California', phone: '(341) 247-3838', email: 'byadavnxtfinancialgroup@gmail.com', image: '/images/agents/marco-yadav.jpg' },
   { name: 'Pankaj Prakash Mandal', rank: 'Financial Director', city: 'Arlington', state: 'Massachusetts', phone: '(781) 518-3554', email: 'pankajnxtfinancialgroup@gmail.com', image: '/images/agents/pankaj-mandal.png' },
   { name: 'Bimlesh Kumar Yadav', rank: 'Financial Director', city: 'Pinole', state: 'California', phone: '(510) 804-9596', email: 'bimleshnxtfinancialgroup@gmail.com', image: '/images/agents/bimlesh-yadav.png' },
+  { name: 'Deepensa Lama', rank: 'Financial Director', city: 'Fremont', state: 'California', phone: '', email: '', image: '/images/agents/deepensa-lama.jpeg' },
   { name: 'Carmelo Aguilar', rank: 'Senior Staff Accountant', city: 'Peabody', state: 'Massachusetts', phone: '(857) 294-2204', email: 'carmelonxtfinancialgroup@gmail.com', image: '/images/agents/carmelo-aguilar.png' },
   { name: 'Makeshwar Yadav', rank: 'Financial Director', city: 'Austin', state: 'Texas', phone: '(512) 521-8817', email: 'makeshwarnxtfinancialgroup@gmail.com', image: '/images/agents/makeshwar-yadav.png' },
   { name: 'Rigoberto Antonio Ayala Rodas', rank: 'Vice President of Sales', city: 'Everett', state: 'Massachusetts', phone: '(617) 331-4093', email: 'rigonxtfinancialgroup@gmail.com', image: '/images/team/rigoberto-ayala.png' },
